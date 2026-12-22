@@ -18,6 +18,12 @@
     "skills": ["platform", "sales-cloud", "service-cloud", "sharing-model"]
   },
   {
+    "id": "nonprofit-cloud-consultant",
+    "domain": "admin",
+    "label": "Salesforce Certified Nonprofit Cloud Consultant",
+    "skills": ["nonprofit-cloud"]
+  },
+  {
     "id": "platform-foundations",
     "domain": "admin",
     "label": "Salesforce Certified Platform Foundations",
